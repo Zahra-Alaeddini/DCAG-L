@@ -1,0 +1,6 @@
+torch>=2.0
+torch-geometric
+numpy
+pandas
+tqdm
+matplotlib
